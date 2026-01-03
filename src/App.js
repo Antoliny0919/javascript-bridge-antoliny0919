@@ -1,5 +1,10 @@
+import InputView from './InputView.js';
+
+
 class App {
-  play() {}
+  async play() {
+    const bridgeSize = await InputView.readBridgeSize();
+  }
 }
 
-module.exports = App;
+export default App;
